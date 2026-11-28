@@ -318,6 +318,16 @@ footer strong{color:var(--white-60);}
 .db-content{padding:24px;min-width:0}
 .db-section-title{font-family:'Space Grotesk',sans-serif;font-size:17px;font-weight:700;color:var(--white);margin-bottom:18px;line-height:1.35}
 .db-footnote{font-size:12px;color:var(--muted);line-height:1.65;margin-top:18px}
+.exam-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.exam-tile{display:flex;align-items:center;gap:14px;padding:14px 16px;background:var(--black-2);border:1px solid var(--border);border-radius:12px;min-width:0}
+.exam-tile .exam-index{margin:0;font-size:11px}
+.exam-tile strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:15px;color:var(--white);line-height:1.2}
+.exam-tile small{display:block;font-size:12px;color:var(--muted);margin-top:3px}
+.exam-tile .exam-pill{margin-left:auto;flex:none;font-size:10.5px;font-weight:600;color:var(--green);background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.25);border-radius:100px;padding:3px 9px}
+@media(max-width:560px){.exam-grid{grid-template-columns:1fr}}
+.dv-word{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:16px;letter-spacing:-.3px;color:#fff}
+.footer-logos .dv-word{font-size:15px;color:var(--white-60)}
+.footer-logos .prime-brand img{opacity:1}
 .data-flow{display:grid;grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr) 20px minmax(0,1fr) 20px minmax(0,1fr);gap:8px;align-items:stretch;width:100%}
 .flow-step{min-width:0;display:flex;flex-direction:column;gap:6px;padding:16px 12px;border:1px solid var(--border);border-radius:12px;background:var(--black-2)}
 .flow-step span{font-family:'Space Grotesk',sans-serif;font-size:10px;font-weight:700;letter-spacing:1.5px;color:var(--blue)}
@@ -373,7 +383,7 @@ footer strong{color:var(--white-60);}
 </style><body>
 <div class="topbar">
   <div class="logo-pair">
-    <img src="https://devphant.com/images/logo.png" alt="Devphant" onerror="this.style.display='none'"/>
+    <img src="https://devphant.com/images/logo.png" alt="Devphant" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'dv-word',textContent:'Devphant'}))"/>
     <span class="logo-sep"></span>
     <a class="prime-brand" href="https://www.primepariksha.com" target="_blank" rel="noopener"><img src="https://www.primepariksha.com/favicon.ico" alt="Prime Pariksha logo"/><span>Prime Pariksha</span></a>
   </div>
@@ -384,7 +394,7 @@ footer strong{color:var(--white-60);}
   <div class="prepared-for"><span class="prep-label">Prepared by Devphant</span></div>
   <div class="hero-badge"><span class="badge-dot"></span> Prime Pariksha · Product Proposal · 2026</div>
   <h1>Prime Pariksha<br/><span class="accent">Rank Prediction SaaS</span></h1>
-  <p class="hero-sub">A focused, multi tenant platform for KCET, COMEDK, NEET UG and NEET PG. Students enter their rank and see the colleges and courses they can get, based on official closing ranks from past counselling rounds.</p>
+  <p class="hero-sub">A focused, multi tenant platform for KCET, COMEDK, NEET UG and NEET PG. On web and as an Android and iOS app, students enter their rank and see the colleges and courses they can get, based on official closing ranks from past counselling rounds.</p>
   <div class="hero-stats">
     <div class="stat-item"><div class="stat-value"><em>₹</em>3,50,000</div><div class="stat-label">Total Project Cost</div></div>
     <div class="stat-item"><div class="stat-value">12 <em style="font-size:14px;font-weight:400;">weeks</em></div><div class="stat-label">Delivery Timeline</div></div>
@@ -456,7 +466,7 @@ footer strong{color:var(--white-60);}
   <div class="db-wrap animate delay-3">
    <div class="db-topbar"><div class="db-title-row"><span class="db-dot"></span><span class="db-title">Prime Pariksha Admin Console</span><span class="db-live">Preview</span></div><span class="db-date">Rank prediction operations</span></div>
    <div class="db-tabs"><div class="db-tab active" onclick="switchTab('overview',this)">📊 Overview</div><div class="db-tab" onclick="switchTab('data',this)">🗂️ Data Operations</div><div class="db-tab" onclick="switchTab('tenants',this)">🏢 Tenants & Users</div><div class="db-tab" onclick="switchTab('plans',this)">💳 Subscriptions</div></div>
-   <div class="db-panel active" id="panel-overview"><div class="kpi-row"><div class="kpi"><div class="kpi-label">Active Tenants</div><div class="kpi-value">08</div><div class="kpi-delta">Sample organisations</div></div><div class="kpi"><div class="kpi-label">Published Datasets</div><div class="kpi-value">12</div><div class="kpi-delta">Across 4 exams</div></div><div class="kpi"><div class="kpi-label">Predictions</div><div class="kpi-value">1,240</div><div class="kpi-delta">Sample prediction requests</div></div><div class="kpi"><div class="kpi-label">Subscriptions</div><div class="kpi-value">06</div><div class="kpi-delta">Sample active plans</div></div></div><div class="db-content"><div class="db-section-title">Exam coverage <span class="db-section-note">04 exams</span></div><div class="progress-list"><div class="progress-item"><div class="progress-label"><span><b class="exam-index">01</b> KCET</span><span>KEA counselling</span></div><div class="progress-track"><div class="progress-fill" style="width:88%"></div></div></div><div class="progress-item"><div class="progress-label"><span><b class="exam-index">02</b> COMEDK</span><span>COMEDK UGET</span></div><div class="progress-track"><div class="progress-fill purple" style="width:80%"></div></div></div><div class="progress-item"><div class="progress-label"><span><b class="exam-index">03</b> NEET UG</span><span>MCC + state counselling</span></div><div class="progress-track"><div class="progress-fill green" style="width:72%"></div></div></div><div class="progress-item"><div class="progress-label"><span><b class="exam-index">04</b> NEET PG</span><span>MCC + state counselling</span></div><div class="progress-track"><div class="progress-fill" style="width:64%"></div></div></div></div></div><p class="db-footnote">Illustrative sample numbers for layout preview only. These are not live business metrics.</p></div></div>
+   <div class="db-panel active" id="panel-overview"><div class="kpi-row"><div class="kpi"><div class="kpi-label">Active Tenants</div><div class="kpi-value">08</div><div class="kpi-delta">Sample organisations</div></div><div class="kpi"><div class="kpi-label">Published Datasets</div><div class="kpi-value">12</div><div class="kpi-delta">Across 4 exams</div></div><div class="kpi"><div class="kpi-label">Predictions</div><div class="kpi-value">1,240</div><div class="kpi-delta">Sample prediction requests</div></div><div class="kpi"><div class="kpi-label">Subscriptions</div><div class="kpi-value">06</div><div class="kpi-delta">Sample active plans</div></div></div><div class="db-content"><div class="db-section-title">Exam coverage <span class="db-section-note">04 exams</span></div><div class="exam-grid"><div class="exam-tile"><b class="exam-index">01</b><div><strong>KCET</strong><small>KEA counselling</small></div><span class="exam-pill">Included</span></div><div class="exam-tile"><b class="exam-index">02</b><div><strong>COMEDK</strong><small>COMEDK UGET</small></div><span class="exam-pill">Included</span></div><div class="exam-tile"><b class="exam-index">03</b><div><strong>NEET UG</strong><small>MCC + state counselling</small></div><span class="exam-pill">Included</span></div><div class="exam-tile"><b class="exam-index">04</b><div><strong>NEET PG</strong><small>MCC + state counselling</small></div><span class="exam-pill">Included</span></div></div><p class="db-footnote">Illustrative sample numbers for layout preview only. These are not live business metrics.</p></div></div>
    <div class="db-panel" id="panel-data"><div class="db-content"><div class="db-section-title">Data import workflow</div><div class="data-flow"><div class="flow-step"><span>01</span><strong>Collect</strong><small>Crawler or upload</small></div><div class="flow-arrow">→</div><div class="flow-step"><span>02</span><strong>Validate</strong><small>Rows & schema</small></div><div class="flow-arrow">→</div><div class="flow-step"><span>03</span><strong>Approve</strong><small>Authorised review</small></div><div class="flow-arrow">→</div><div class="flow-step"><span>04</span><strong>Publish</strong><small>Lock version</small></div></div><p class="db-footnote">Only approved and published datasets become available to the prediction engine.</p></div></div>
    <div class="db-panel" id="panel-tenants"><div class="db-content"><div class="db-section-title">Tenant administration</div><div class="mini-table"><div class="mini-row mini-head"><span>Workspace</span><span>Users</span><span>Status</span></div><div class="mini-row"><span>Organisation A</span><span>Tenant-managed</span><span class="status-pill">Active</span></div><div class="mini-row"><span>Organisation B</span><span>Tenant-managed</span><span class="status-pill">Active</span></div><div class="mini-row"><span>Organisation C</span><span>Tenant-managed</span><span class="status-pill">Configured</span></div></div><p class="db-footnote">Sample records are illustrative; tenant isolation and permissions are enforced by the application.</p></div></div>
    <div class="db-panel" id="panel-plans"><div class="db-content"><div class="db-section-title">Subscription lifecycle</div><div class="subscription-steps"><div><span class="status-dot green"></span><strong>Active</strong><small>Features enabled</small></div><div><span class="status-dot amber"></span><strong>Trial</strong><small>Limited access</small></div><div><span class="status-dot red"></span><strong>Expired or Cancelled</strong><small>Access by plan rules</small></div></div><p class="db-footnote">Payments run through Cashfree. Plan names, prices and quotas will be finalised with Prime Pariksha.</p></div></div>
@@ -478,11 +488,22 @@ footer strong{color:var(--white-60);}
  <div class="container">
   <div class="eyebrow animate">Scope Boundaries</div><h2 class="section-title animate delay-1">College prediction by rank — and nothing beyond it</h2><p class="section-desc animate delay-2">This proposal covers rank-based college prediction for four exams and its SaaS administration. It does not include adjacent exam-preparation or counselling products.</p>
   <div class="feature-grid animate delay-3">
-   <div class="feature-card"><div class="feature-icon">✓</div><h3>Included</h3><p>KCET and COMEDK; NEET UG and NEET PG for MCC All India counselling and state counselling, added state by state in an agreed priority order starting with Karnataka; cut-off data from the 2025 cycle onwards; crawler with manual upload fallback; master data; multi tenant setup; user roles; dashboards; Cashfree subscriptions; deployment and handover.</p></div>
+   <div class="feature-card"><div class="feature-icon">✓</div><h3>Included</h3><p>KCET and COMEDK; NEET UG and NEET PG for MCC All India counselling and state counselling, added state by state in an agreed priority order starting with Karnataka; cut-off data from the 2025 cycle onwards; crawler with manual upload fallback; master data; web platform plus Android and iOS app; multi tenant setup; user roles; dashboards; Cashfree subscriptions; deployment and handover.</p></div>
    <div class="feature-card"><div class="feature-icon">×</div><h3>Excluded</h3><p>Predicting rank from marks or scores, AYUSH counselling, NEET MDS, JEE and other exams, counselling choice filling or allotment, admission application processing, mock tests, question banks, learning management, video courses, CRM beyond agreed admin functions, and unrelated modules.</p></div>
    <div class="feature-card"><div class="feature-icon">!</div><h3>Dependencies</h3><p>Prime Pariksha confirms the state rollout order, provides any data not published on official sites, nominates reviewers, and supplies timely feedback and access to required services.</p></div>
   </div>
   <div class="note-panel"><strong>Important assumptions:</strong> Predictions are based on official closing ranks from past rounds; they are a guide, not a guarantee of admission. Server hosting is covered under the AMC. Cashfree transaction fees, paid third-party APIs and services, and future enhancements are excluded unless agreed in writing.</div>
+ </div>
+</section>
+<section>
+ <div class="container">
+  <div class="eyebrow animate">Mobile App</div><h2 class="section-title animate delay-1">Take it to Android and iOS</h2><p class="section-desc animate delay-2">The web platform is built mobile-first, so students can use it on their phones from launch. The project also includes a native app on the Google Play Store and Apple App Store, running on the same backend, data and subscriptions.</p>
+  <div class="feature-grid animate delay-3">
+   <div class="feature-card"><div class="feature-icon">📱</div><h3>Same features, in an app</h3><p>College finder by rank, cut-off explorer with filters, and the student's plan and subscription, all for KCET, COMEDK, NEET UG and NEET PG.</p></div>
+   <div class="feature-card"><div class="feature-icon">🔔</div><h3>Alerts when rounds publish</h3><p>Push notifications when new cut-offs or a new counselling round goes live, plus saved shortlists so students can return to the colleges they care about.</p></div>
+   <div class="feature-card"><div class="feature-icon">⚙️</div><h3>One codebase, both stores</h3><p>A single cross-platform app for Android and iOS, using the same APIs and admin panel, so data published once appears on web and app together.</p></div>
+  </div>
+  <div class="note-panel"><strong>Included in the project cost:</strong> The Android and iOS app is part of the ₹3,50,000 project cost. The app is released to the stores after the web launch, on dates agreed at kickoff. Google Play and Apple developer account fees are paid by Prime Pariksha, and the stores' rules on in-app payments may affect how subscriptions are sold inside the app.</div>
  </div>
 </section>
 <section>
@@ -494,6 +515,7 @@ footer strong{color:var(--white-60);}
    <div class="total-row"><span class="total-label">College prediction, cut-off explorer & master data</span><span class="total-val">Included</span></div>
    <div class="total-row"><span class="total-label">Crawler, uploads, multi-tenancy, dashboards & subscriptions</span><span class="total-val">Included</span></div>
    <div class="total-row"><span class="total-label">QA, deployment & handover</span><span class="total-val">Included</span></div>
+   <div class="total-row"><span class="total-label">Mobile app for Android & iOS</span><span class="total-val">Included</span></div>
    <div class="total-row total-grand"><div><span class="total-label">Total Project Cost</span><span class="gst-note">One-time cost for the scope above</span></div><div style="text-align:right"><span class="total-val"><em>₹</em>3,50,000</span></div></div>
   </div>
 
@@ -506,7 +528,7 @@ footer strong{color:var(--white-60);}
    </ul>
    <div class="total-row total-grand"><div><span class="total-label">AMC</span><span class="gst-note">₹10,000 per month, starting from go-live</span></div><div style="text-align:right;white-space:nowrap;margin-left:12px"><span class="total-val"><em>₹</em>1,20,000 <span style="font-size:13px;font-weight:500;color:var(--muted)">/ year</span></span></div></div>
   </div>
-  <div class="amc-note" style="margin-top:18px"><div class="amc-icon">＋</div><p><strong>Additional work on a man-day basis</strong><br/>Anything outside the scope of this proposal, such as new exams, new features or changes to agreed modules, is charged on a man-day basis according to the effort involved. Each request is estimated and approved before work starts.</p></div>
+  <div class="amc-note" style="margin-top:18px"><div class="amc-icon">＋</div><p><strong>Additional work on a man-day basis</strong><br/>Anything outside the scope of this proposal, such as new exams, new features or changes to agreed modules on web or app, is charged on a man-day basis according to the effort involved. Each request is estimated and approved before work starts.</p></div>
   <div class="amc-note" style="margin-top:18px"><div class="amc-icon">◷</div><p><strong>Delivery timeline: 12 weeks</strong><br/>The timeline starts after kickoff, scope sign-off and receipt of required data/access. Delays in source data, approvals, or feedback may shift the launch date. Payment milestones can be confirmed in the final agreement.</p></div>
  </div>
 </section>
@@ -514,7 +536,7 @@ footer strong{color:var(--white-60);}
  <div class="container"><div class="eyebrow">Next Step</div><h2>Ready to build<br/>Prime Pariksha with <span style="color:var(--blue)">Devphant?</span></h2><p>Confirm the scope, nominate the project stakeholders, and schedule kickoff to begin the 12-week delivery plan.</p><a class="cta-link" href="https://www.primepariksha.com" target="_blank" rel="noopener">Prime Pariksha website ↗</a></div>
 </section>
 <footer>
- <div class="footer-logos"><img src="https://devphant.com/images/logo.png" alt="Devphant" onerror="this.style.display='none'"/><span class="footer-sep">×</span><span class="prime-brand" style="display:flex;align-items:center;gap:8px"><img src="https://www.primepariksha.com/favicon.ico" alt="Prime Pariksha logo" style="height:22px;width:22px;object-fit:contain;background:#fff;border-radius:4px;padding:2px"/><strong style="color:#fff;font-family:'Space Grotesk',sans-serif">Prime Pariksha</strong></span></div>
+ <div class="footer-logos"><img src="https://devphant.com/images/logo.png" alt="Devphant" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'dv-word',textContent:'Devphant'}))"/><span class="footer-sep">×</span><span class="prime-brand" style="display:flex;align-items:center;gap:8px"><img src="https://www.primepariksha.com/favicon.ico" alt="Prime Pariksha logo" style="height:22px;width:22px;object-fit:contain;background:#fff;border-radius:4px;padding:2px"/><strong style="color:#fff;font-family:'Space Grotesk',sans-serif">Prime Pariksha</strong></span></div>
  <div class="footer-div"></div><p><strong>Prime Pariksha — Rank Prediction SaaS</strong><br/>Product scope & project proposal · Prepared by Devphant · Revised November 2026</p><p>Confidential proposal. Final scope and commercial terms are subject to written approval.</p>
 </footer>
 <script>
