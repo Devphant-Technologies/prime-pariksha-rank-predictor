@@ -131,6 +131,12 @@ section{padding:60px 0;border-bottom:1px solid var(--border);}
 .amc-feats li span{color:var(--blue);flex-shrink:0;margin-top:1px;}
 .amc-note{background:rgba(74,158,231,.06);border:1px solid var(--blue-border);border-radius:12px;padding:16px 20px;display:flex;gap:12px;align-items:flex-start;}
 .amc-note p{font-size:13px;color:rgba(255,255,255,.65);line-height:1.65;}
+.amc-list{list-style:none;margin:0;padding:0;}
+.amc-list li{display:flex;gap:10px;align-items:flex-start;padding:14px 24px;border-bottom:1px solid var(--border);font-size:13px;color:var(--white-60);line-height:1.6;}
+.amc-list li:last-child{border-bottom:none;}
+.amc-list li b{color:var(--white);font-weight:600;}
+.amc-tick{color:var(--green);font-weight:700;flex:none;}
+.section-sub{font-family:'Space Grotesk',sans-serif;font-size:17px;font-weight:700;color:var(--white);margin:36px 0 12px;}
 
 /* DASHBOARD */
 .db-wrap{background:var(--black-3);border:1px solid var(--border);border-radius:20px;overflow:hidden;}
@@ -371,56 +377,56 @@ footer strong{color:var(--white-60);}
     <span class="logo-sep"></span>
     <a class="prime-brand" href="https://www.primepariksha.com" target="_blank" rel="noopener"><img src="https://www.primepariksha.com/favicon.ico" alt="Prime Pariksha logo"/><span>Prime Pariksha</span></a>
   </div>
-  <div class="topbar-right"><strong>Rank Prediction SaaS</strong> &nbsp;·&nbsp; Project Proposal &nbsp;·&nbsp; October 2026</div>
+  <div class="topbar-right"><strong>Rank Prediction SaaS</strong> &nbsp;·&nbsp; Project Proposal &nbsp;·&nbsp; Revised November 2026</div>
 </div>
 <div class="hero">
   <div class="hero-glow"></div><div class="hero-glow-2"></div>
   <div class="prepared-for"><span class="prep-label">Prepared by Devphant</span></div>
   <div class="hero-badge"><span class="badge-dot"></span> Prime Pariksha · Product Proposal · 2026</div>
   <h1>Prime Pariksha<br/><span class="accent">Rank Prediction SaaS</span></h1>
-  <p class="hero-sub">A focused, multi tenant rank prediction platform for NEET PG, NEET UG and JEE — with managed college/AIR data, state wise result uploads, dashboards and subscriptions.</p>
+  <p class="hero-sub">A focused, multi tenant platform for KCET, COMEDK, NEET UG and NEET PG. Students enter their rank and see the colleges and courses they can get, based on official closing ranks from past counselling rounds.</p>
   <div class="hero-stats">
-    <div class="stat-item"><div class="stat-value"><em>₹</em>3,00,000</div><div class="stat-label">Total Project Cost</div></div>
+    <div class="stat-item"><div class="stat-value"><em>₹</em>3,50,000</div><div class="stat-label">Total Project Cost</div></div>
     <div class="stat-item"><div class="stat-value">12 <em style="font-size:14px;font-weight:400;">weeks</em></div><div class="stat-label">Delivery Timeline</div></div>
-    <div class="stat-item"><div class="stat-value">03</div><div class="stat-label">Exam Categories</div></div>
-    <div class="stat-item"><div class="stat-value">SaaS</div><div class="stat-label">Multi tenant Platform</div></div>
+    <div class="stat-item"><div class="stat-value">04</div><div class="stat-label">Exams Covered</div></div>
+    <div class="stat-item"><div class="stat-value"><em>₹</em>10,000 <em style="font-size:14px;font-weight:400;">/ month</em></div><div class="stat-label">AMC incl. Server</div></div>
   </div>
 </div>
 <section>
  <div class="container">
   <div class="eyebrow animate">Product Overview</div>
   <h2 class="section-title animate delay-1">One focused platform. One core outcome.</h2>
-  <p class="section-desc animate delay-2">Build the operational foundation for Prime Pariksha to manage rank prediction data and deliver prediction experiences to students and partner organisations. This scope is intentionally limited to rank prediction and the SaaS capabilities required to operate it.</p>
+  <p class="section-desc animate delay-2">Build the operational foundation for Prime Pariksha to collect official counselling cut-off data and turn it into rank-based college predictions for students and partner organisations. This scope is intentionally limited to that, plus the SaaS capabilities required to operate it.</p>
   <div class="feature-grid animate delay-3">
-   <div class="feature-card"><div class="feature-icon">🎯</div><h3>Rank Prediction</h3><p>Dedicated prediction journeys for NEET PG, NEET UG and JEE, using configured datasets and agreed prediction rules.</p></div>
-   <div class="feature-card"><div class="feature-icon">🏛️</div><h3>College & AIR Data</h3><p>Maintain college records and historical AIR/cutoff mappings, with versioning and a controlled publish/lock workflow.</p></div>
-   <div class="feature-card"><div class="feature-icon">🧩</div><h3>SaaS Operations</h3><p>Support multiple organisations, user creation, role based access, dashboards and subscription-based entitlements.</p></div>
+   <div class="feature-card"><div class="feature-icon">🎯</div><h3>Rank-based College Prediction</h3><p>Students pick KCET, COMEDK, NEET UG or NEET PG, enter their rank, category and quota, and see which colleges and courses closed at or beyond that rank in past rounds.</p></div>
+   <div class="feature-card"><div class="feature-icon">🏛️</div><h3>Counselling Master Data</h3><p>Colleges, courses, categories, quotas and counselling rounds for each exam, with closing ranks kept under a controlled review and publish workflow.</p></div>
+   <div class="feature-card"><div class="feature-icon">🧩</div><h3>SaaS Operations</h3><p>Support multiple organisations, user creation, role based access, dashboards and per-exam subscriptions paid through Cashfree.</p></div>
   </div>
   <div class="eyebrow animate">Functional Scope</div>
   <h2 class="section-title animate delay-1">Modules & Deliverables</h2>
-  <p class="section-desc animate delay-2">The initial release includes the following modules. Exam-specific inputs, data formats and prediction logic will be finalised during discovery.</p>
+  <p class="section-desc animate delay-2">The initial release includes the following modules. Exam-specific inputs, category codes and data formats will be confirmed during discovery.</p>
 
-  <div class="phase-header p1 animate"><div><div class="phase-num p1">Module 01</div><div class="phase-name">Rank Prediction Engine</div></div><div class="phase-total p1">Core Product</div></div>
+  <div class="phase-header p1 animate"><div><div class="phase-num p1">Module 01</div><div class="phase-name">Rank-based College Prediction</div></div><div class="phase-total p1">Core Product</div></div>
   <div class="scope-wrap animate"><table class="scope-table"><thead><tr><th style="width:44px">#</th><th>Deliverable</th><th>Description</th><th style="width:125px">Access</th></tr></thead><tbody>
-   <tr><td class="td-num">01</td><td><div class="td-title">Exam selection</div></td><td><div class="td-desc">Separate rank prediction flows for NEET PG, NEET UG and JEE, with exam specific fields and rules.</div></td><td class="td-week">Student / User</td></tr>
-   <tr><td class="td-num">02</td><td><div class="td-title">Prediction form & results</div></td><td><div class="td-desc">Capture agreed inputs, calculate an estimated rank using configured datasets/rules, and display a clear result summary.</div></td><td class="td-week">Student / User</td></tr>
-   <tr><td class="td-num">03</td><td><div class="td-title">Prediction history</div></td><td><div class="td-desc">Store and display previous predictions where permitted by the selected plan and organisation configuration.</div></td><td class="td-week">Subscribed user</td></tr>
-   <tr><td class="td-num">04</td><td><div class="td-title">Prediction configuration</div></td><td><div class="td-desc">Manage exam years, dataset versions and prediction settings through a controlled admin workflow.</div></td><td class="td-week">Platform admin</td></tr>
+   <tr><td class="td-num">01</td><td><div class="td-title">Exam selection</div></td><td><div class="td-desc">Separate flows for KCET, COMEDK, NEET UG and NEET PG, each with its own counselling authority, rank type, categories and quotas.</div></td><td class="td-week">Student / User</td></tr>
+   <tr><td class="td-num">02</td><td><div class="td-title">College finder by rank</div></td><td><div class="td-desc">Student enters rank, category and quota; results list the colleges and courses whose previous closing ranks fit, with the closest matches highlighted.</div></td><td class="td-week">Student / User</td></tr>
+   <tr><td class="td-num">03</td><td><div class="td-title">Cut-off explorer</div></td><td><div class="td-desc">Table view of closing ranks with filters for year, round, category, quota, course, college and city. Users choose which columns to see, and it works on mobile.</div></td><td class="td-week">Subscribed user</td></tr>
+   <tr><td class="td-num">04</td><td><div class="td-title">Exam & round configuration</div></td><td><div class="td-desc">Manage exam years, counselling rounds and which published data is live for students, through a controlled admin workflow.</div></td><td class="td-week">Platform admin</td></tr>
   </tbody></table></div>
 
-  <div class="phase-header p2 animate"><div><div class="phase-num p2">Module 02</div><div class="phase-name">College & AIR Rank Database</div></div><div class="phase-total p2">Data Management</div></div>
+  <div class="phase-header p2 animate"><div><div class="phase-num p2">Module 02</div><div class="phase-name">College, Course & Cut-off Master Data</div></div><div class="phase-total p2">Data Management</div></div>
   <div class="scope-wrap animate"><table class="scope-table"><thead><tr><th style="width:44px">#</th><th>Deliverable</th><th>Description</th><th style="width:125px">Access</th></tr></thead><tbody>
-   <tr><td class="td-num">05</td><td><div class="td-title">College master</div></td><td><div class="td-desc">Create and manage college records with relevant exam, course/programme, state and agreed identifiers.</div></td><td class="td-week">Platform admin</td></tr>
-   <tr><td class="td-num">06</td><td><div class="td-title">AIR / cutoff mapping</div></td><td><div class="td-desc">Maintain historical AIR or cutoff-rank records by exam year and available state/category/quota/course dimensions.</div></td><td class="td-week">Data admin</td></tr>
-   <tr><td class="td-num">07</td><td><div class="td-title">Versioning & data lock</div></td><td><div class="td-desc">Review, approve, lock and publish a dataset version so live predictions use a controlled data snapshot.</div></td><td class="td-week">Authorised admin</td></tr>
-   <tr><td class="td-num">08</td><td><div class="td-title">Search & filters</div></td><td><div class="td-desc">Find and filter college records by supported attributes. College discovery remains limited to rank-related data.</div></td><td class="td-week">Permitted users</td></tr>
+   <tr><td class="td-num">05</td><td><div class="td-title">College master</div></td><td><div class="td-desc">Create and manage college records with each counselling authority's own college codes, type, city and state, plus a review step for newly found colleges.</div></td><td class="td-week">Platform admin</td></tr>
+   <tr><td class="td-num">06</td><td><div class="td-title">Courses, categories & quotas</div></td><td><div class="td-desc">Master lists per exam: courses and branch groups, base categories, special reservations (such as rural, Kannada medium, Kalyana Karnataka) and seat quotas (All India, state, private, management, NRI).</div></td><td class="td-week">Data admin</td></tr>
+   <tr><td class="td-num">07</td><td><div class="td-title">Closing-rank records</div></td><td><div class="td-desc">Closing rank for every college, course, category, quota, round and year, starting with the 2025 counselling cycle.</div></td><td class="td-week">Authorised admin</td></tr>
+   <tr><td class="td-num">08</td><td><div class="td-title">Versioning & publish</div></td><td><div class="td-desc">Review, approve and publish each round's data so live predictions only use checked records. Re-publishing replaces the earlier version cleanly.</div></td><td class="td-week">Authorised admin</td></tr>
   </tbody></table></div>
 
-  <div class="phase-header p1 animate"><div><div class="phase-num p1">Module 03</div><div class="phase-name">State wise Results Upload & Data Operations</div></div><div class="phase-total p1">Data Workflow</div></div>
+  <div class="phase-header p1 animate"><div><div class="phase-num p1">Module 03</div><div class="phase-name">Official Data Collection & Data Operations</div></div><div class="phase-total p1">Data Workflow</div></div>
   <div class="scope-wrap animate"><table class="scope-table"><thead><tr><th style="width:44px">#</th><th>Deliverable</th><th>Description</th><th style="width:125px">Access</th></tr></thead><tbody>
-   <tr><td class="td-num">09</td><td><div class="td-title">Bulk upload</div></td><td><div class="td-desc">Upload structured CSV/XLSX files for a selected exam, year and state/region after results or official data are released.</div></td><td class="td-week">Data admin</td></tr>
-   <tr><td class="td-num">10</td><td><div class="td-title">Validation & error report</div></td><td><div class="td-desc">Validate required columns, formats, duplicates and invalid values; show row level issues before import.</div></td><td class="td-week">Data admin</td></tr>
-   <tr><td class="td-num">11</td><td><div class="td-title">Review, approve & publish</div></td><td><div class="td-desc">Keep uploads in draft/review until approved. Publish a new dataset version and retain an audit trail.</div></td><td class="td-week">Authorised admin</td></tr>
+   <tr><td class="td-num">09</td><td><div class="td-title">Automated crawler</div></td><td><div class="td-desc">Monitors official counselling sites (KEA, COMEDK, MCC and state portals) and downloads new cut-off and allotment PDFs as they are released.</div></td><td class="td-week">Data admin</td></tr>
+   <tr><td class="td-num">10</td><td><div class="td-title">PDF reading & manual upload fallback</div></td><td><div class="td-desc">Reads published PDFs into structured records. If a site changes or a file cannot be read, admins upload the PDF or a CSV/XLSX manually.</div></td><td class="td-week">Data admin</td></tr>
+   <tr><td class="td-num">11</td><td><div class="td-title">Validation, review & publish</div></td><td><div class="td-desc">Checks year, round, category codes, college and course matches and rank values. Nothing goes live until an admin approves it, with an audit trail.</div></td><td class="td-week">Authorised admin</td></tr>
    <tr><td class="td-num">12</td><td><div class="td-title">Import history</div></td><td><div class="td-desc">View upload status, uploader, timestamp, record counts and validation outcomes; reprocess failed imports where feasible.</div></td><td class="td-week">Platform admin</td></tr>
   </tbody></table></div>
 
@@ -436,10 +442,10 @@ footer strong{color:var(--white-60);}
   <div class="scope-wrap animate"><table class="scope-table"><thead><tr><th style="width:44px">#</th><th>Deliverable</th><th>Description</th><th style="width:125px">Access</th></tr></thead><tbody>
    <tr><td class="td-num">17</td><td><div class="td-title">Platform dashboard</div></td><td><div class="td-desc">Overview of tenants, users, exam datasets, upload activity, prediction activity and subscription status.</div></td><td class="td-week">Platform admin</td></tr>
    <tr><td class="td-num">18</td><td><div class="td-title">Tenant dashboard</div></td><td><div class="td-desc">Tenant-scoped overview of users, permitted product usage, plan status and available rank prediction features.</div></td><td class="td-week">Tenant admin</td></tr>
-   <tr><td class="td-num">19</td><td><div class="td-title">Plans & entitlements</div></td><td><div class="td-desc">Configure subscription plans and define access limits/features, such as exams, usage quotas or user seats.</div></td><td class="td-week">Platform admin</td></tr>
-   <tr><td class="td-num">20</td><td><div class="td-title">Subscription lifecycle</div></td><td><div class="td-desc">Track active, trial, expired and cancelled states; integrate payment gateway and update subscription status as agreed.</div></td><td class="td-week">Admin / Subscriber</td></tr>
+   <tr><td class="td-num">19</td><td><div class="td-title">Plans & entitlements</div></td><td><div class="td-desc">Configure subscription plans with separate pricing per exam (KCET, COMEDK, NEET UG, NEET PG) and define access limits, such as usage quotas or user seats.</div></td><td class="td-week">Platform admin</td></tr>
+   <tr><td class="td-num">20</td><td><div class="td-title">Subscription lifecycle</div></td><td><div class="td-desc">Track active, trial, expired and cancelled states; collect payments through the Cashfree payment gateway and update subscription status automatically.</div></td><td class="td-week">Admin / Subscriber</td></tr>
   </tbody></table></div>
-  <div class="note-panel"><strong>Data governance principle:</strong> Uploaded records will not immediately alter live predictions. Each import follows validation and approval, and production predictions use a clearly identified, locked dataset version.</div>
+  <div class="note-panel"><strong>Data governance principle:</strong> Crawled or uploaded records never change live predictions on their own. Each file is validated and approved first, and students only see published data.</div>
  </div>
 </section>
 <section>
@@ -450,10 +456,10 @@ footer strong{color:var(--white-60);}
   <div class="db-wrap animate delay-3">
    <div class="db-topbar"><div class="db-title-row"><span class="db-dot"></span><span class="db-title">Prime Pariksha Admin Console</span><span class="db-live">Preview</span></div><span class="db-date">Rank prediction operations</span></div>
    <div class="db-tabs"><div class="db-tab active" onclick="switchTab('overview',this)">📊 Overview</div><div class="db-tab" onclick="switchTab('data',this)">🗂️ Data Operations</div><div class="db-tab" onclick="switchTab('tenants',this)">🏢 Tenants & Users</div><div class="db-tab" onclick="switchTab('plans',this)">💳 Subscriptions</div></div>
-   <div class="db-panel active" id="panel-overview"><div class="kpi-row"><div class="kpi"><div class="kpi-label">Active Tenants</div><div class="kpi-value">08</div><div class="kpi-delta">Sample organisations</div></div><div class="kpi"><div class="kpi-label">Published Datasets</div><div class="kpi-value">12</div><div class="kpi-delta">Across 3 exam modules</div></div><div class="kpi"><div class="kpi-label">Predictions</div><div class="kpi-value">1,240</div><div class="kpi-delta">Sample prediction requests</div></div><div class="kpi"><div class="kpi-label">Subscriptions</div><div class="kpi-value">06</div><div class="kpi-delta">Sample active plans</div></div></div><div class="db-content"><div class="db-section-title">Exam coverage <span class="db-section-note">03 modules</span></div><div class="progress-list"><div class="progress-item"><div class="progress-label"><span><b class="exam-index">01</b> NEET PG</span><span>Rank prediction</span></div><div class="progress-track"><div class="progress-fill" style="width:88%"></div></div></div><div class="progress-item"><div class="progress-label"><span><b class="exam-index">02</b> NEET UG</span><span>Rank prediction</span></div><div class="progress-track"><div class="progress-fill purple" style="width:76%"></div></div></div><div class="progress-item"><div class="progress-label"><span><b class="exam-index">03</b> JEE</span><span>Rank prediction</span></div><div class="progress-track"><div class="progress-fill green" style="width:69%"></div></div></div></div><p class="db-footnote">Illustrative sample numbers for layout preview only. These are not live business metrics.</p></div></div>
-   <div class="db-panel" id="panel-data"><div class="db-content"><div class="db-section-title">Data import workflow</div><div class="data-flow"><div class="flow-step"><span>01</span><strong>Upload</strong><small>CSV / XLSX</small></div><div class="flow-arrow">→</div><div class="flow-step"><span>02</span><strong>Validate</strong><small>Rows & schema</small></div><div class="flow-arrow">→</div><div class="flow-step"><span>03</span><strong>Approve</strong><small>Authorised review</small></div><div class="flow-arrow">→</div><div class="flow-step"><span>04</span><strong>Publish</strong><small>Lock version</small></div></div><p class="db-footnote">Only approved and published datasets become available to the prediction engine.</p></div></div>
+   <div class="db-panel active" id="panel-overview"><div class="kpi-row"><div class="kpi"><div class="kpi-label">Active Tenants</div><div class="kpi-value">08</div><div class="kpi-delta">Sample organisations</div></div><div class="kpi"><div class="kpi-label">Published Datasets</div><div class="kpi-value">12</div><div class="kpi-delta">Across 4 exams</div></div><div class="kpi"><div class="kpi-label">Predictions</div><div class="kpi-value">1,240</div><div class="kpi-delta">Sample prediction requests</div></div><div class="kpi"><div class="kpi-label">Subscriptions</div><div class="kpi-value">06</div><div class="kpi-delta">Sample active plans</div></div></div><div class="db-content"><div class="db-section-title">Exam coverage <span class="db-section-note">04 exams</span></div><div class="progress-list"><div class="progress-item"><div class="progress-label"><span><b class="exam-index">01</b> KCET</span><span>KEA counselling</span></div><div class="progress-track"><div class="progress-fill" style="width:88%"></div></div></div><div class="progress-item"><div class="progress-label"><span><b class="exam-index">02</b> COMEDK</span><span>COMEDK UGET</span></div><div class="progress-track"><div class="progress-fill purple" style="width:80%"></div></div></div><div class="progress-item"><div class="progress-label"><span><b class="exam-index">03</b> NEET UG</span><span>MCC + state counselling</span></div><div class="progress-track"><div class="progress-fill green" style="width:72%"></div></div></div><div class="progress-item"><div class="progress-label"><span><b class="exam-index">04</b> NEET PG</span><span>MCC + state counselling</span></div><div class="progress-track"><div class="progress-fill" style="width:64%"></div></div></div></div></div><p class="db-footnote">Illustrative sample numbers for layout preview only. These are not live business metrics.</p></div></div>
+   <div class="db-panel" id="panel-data"><div class="db-content"><div class="db-section-title">Data import workflow</div><div class="data-flow"><div class="flow-step"><span>01</span><strong>Collect</strong><small>Crawler or upload</small></div><div class="flow-arrow">→</div><div class="flow-step"><span>02</span><strong>Validate</strong><small>Rows & schema</small></div><div class="flow-arrow">→</div><div class="flow-step"><span>03</span><strong>Approve</strong><small>Authorised review</small></div><div class="flow-arrow">→</div><div class="flow-step"><span>04</span><strong>Publish</strong><small>Lock version</small></div></div><p class="db-footnote">Only approved and published datasets become available to the prediction engine.</p></div></div>
    <div class="db-panel" id="panel-tenants"><div class="db-content"><div class="db-section-title">Tenant administration</div><div class="mini-table"><div class="mini-row mini-head"><span>Workspace</span><span>Users</span><span>Status</span></div><div class="mini-row"><span>Organisation A</span><span>Tenant-managed</span><span class="status-pill">Active</span></div><div class="mini-row"><span>Organisation B</span><span>Tenant-managed</span><span class="status-pill">Active</span></div><div class="mini-row"><span>Organisation C</span><span>Tenant-managed</span><span class="status-pill">Configured</span></div></div><p class="db-footnote">Sample records are illustrative; tenant isolation and permissions are enforced by the application.</p></div></div>
-   <div class="db-panel" id="panel-plans"><div class="db-content"><div class="db-section-title">Subscription lifecycle</div><div class="subscription-steps"><div><span class="status-dot green"></span><strong>Active</strong><small>Features enabled</small></div><div><span class="status-dot amber"></span><strong>Trial</strong><small>Limited access</small></div><div><span class="status-dot red"></span><strong>Expired or Cancelled</strong><small>Access by plan rules</small></div></div><p class="db-footnote">Plan names, prices, quotas and payment gateway will be finalised with Prime Pariksha.</p></div></div>
+   <div class="db-panel" id="panel-plans"><div class="db-content"><div class="db-section-title">Subscription lifecycle</div><div class="subscription-steps"><div><span class="status-dot green"></span><strong>Active</strong><small>Features enabled</small></div><div><span class="status-dot amber"></span><strong>Trial</strong><small>Limited access</small></div><div><span class="status-dot red"></span><strong>Expired or Cancelled</strong><small>Access by plan rules</small></div></div><p class="db-footnote">Payments run through Cashfree. Plan names, prices and quotas will be finalised with Prime Pariksha.</p></div></div>
   </div>
  </div>
 </section>
@@ -461,35 +467,47 @@ footer strong{color:var(--white-60);}
  <div class="container">
   <div class="eyebrow animate">Delivery Plan</div><h2 class="section-title animate delay-1">12-week implementation roadmap</h2><p class="section-desc animate delay-2">Delivery begins after kickoff and scope sign-off. The sequence below is indicative and may overlap based on data readiness and feedback cycles.</p>
   <div class="timeline-grid animate delay-3">
-   <div class="timeline-card"><div class="week">Weeks 1 to 2</div><h3>Discovery & Design</h3><p>Confirm exam inputs, roles, tenant model, data formats, prediction rules and UI/UX.</p></div>
-   <div class="timeline-card"><div class="week">Weeks 3 to 5</div><h3>Core Platform</h3><p>Build authentication, tenant setup, user management, college master and prediction flows.</p></div>
-   <div class="timeline-card"><div class="week">Weeks 6 to 9</div><h3>Data & SaaS Modules</h3><p>Implement uploads, validation, dataset publishing, dashboards, plans and subscription lifecycle.</p></div>
+   <div class="timeline-card"><div class="week">Weeks 1 to 2</div><h3>Discovery & Design</h3><p>Confirm exams, official sources, category and quota codes, roles, tenant model, state rollout order and UI/UX.</p></div>
+   <div class="timeline-card"><div class="week">Weeks 3 to 5</div><h3>Core Platform</h3><p>Build authentication, tenant setup, user management, master data, and the KCET and COMEDK flows.</p></div>
+   <div class="timeline-card"><div class="week">Weeks 6 to 9</div><h3>Data & SaaS Modules</h3><p>Implement the crawler, PDF reading, review and publishing, NEET UG and PG data, dashboards and Cashfree subscriptions.</p></div>
    <div class="timeline-card"><div class="week">Weeks 10 to 12</div><h3>QA & Launch</h3><p>End-to-end testing, UAT fixes, deployment, handover and production launch support.</p></div>
   </div>
  </div>
 </section>
 <section>
  <div class="container">
-  <div class="eyebrow animate">Scope Boundaries</div><h2 class="section-title animate delay-1">Rank prediction — and nothing beyond it</h2><p class="section-desc animate delay-2">This proposal covers the rank prediction product and its SaaS administration. It does not include adjacent exam-preparation or counselling products.</p>
+  <div class="eyebrow animate">Scope Boundaries</div><h2 class="section-title animate delay-1">College prediction by rank — and nothing beyond it</h2><p class="section-desc animate delay-2">This proposal covers rank-based college prediction for four exams and its SaaS administration. It does not include adjacent exam-preparation or counselling products.</p>
   <div class="feature-grid animate delay-3">
-   <div class="feature-card"><div class="feature-icon">✓</div><h3>Included</h3><p>NEET PG, NEET UG and JEE rank prediction; college/AIR data; state wise uploads; validation and approvals; multi tenant setup; user roles; dashboards; subscription management; agreed deployment and handover.</p></div>
-   <div class="feature-card"><div class="feature-icon">×</div><h3>Excluded</h3><p>Counselling choice filling or allotment, admission application processing, mock tests, question banks, learning management, video courses, CRM beyond agreed admin functions, and unrelated modules.</p></div>
-   <div class="feature-card"><div class="feature-icon">!</div><h3>Dependencies</h3><p>Prime Pariksha provides lawful source datasets, confirms prediction logic and data schemas, nominates reviewers, and supplies timely feedback and access to required services.</p></div>
+   <div class="feature-card"><div class="feature-icon">✓</div><h3>Included</h3><p>KCET and COMEDK; NEET UG and NEET PG for MCC All India counselling and state counselling, added state by state in an agreed priority order starting with Karnataka; cut-off data from the 2025 cycle onwards; crawler with manual upload fallback; master data; multi tenant setup; user roles; dashboards; Cashfree subscriptions; deployment and handover.</p></div>
+   <div class="feature-card"><div class="feature-icon">×</div><h3>Excluded</h3><p>Predicting rank from marks or scores, AYUSH counselling, NEET MDS, JEE and other exams, counselling choice filling or allotment, admission application processing, mock tests, question banks, learning management, video courses, CRM beyond agreed admin functions, and unrelated modules.</p></div>
+   <div class="feature-card"><div class="feature-icon">!</div><h3>Dependencies</h3><p>Prime Pariksha confirms the state rollout order, provides any data not published on official sites, nominates reviewers, and supplies timely feedback and access to required services.</p></div>
   </div>
-  <div class="note-panel"><strong>Important assumptions:</strong> Prediction accuracy depends on the quality, completeness and relevance of supplied datasets and the agreed prediction methodology. Third-party services, hosting, payment gateway charges, paid APIs, and future enhancements are excluded unless explicitly agreed in writing.</div>
+  <div class="note-panel"><strong>Important assumptions:</strong> Predictions are based on official closing ranks from past rounds; they are a guide, not a guarantee of admission. Server hosting is covered under the AMC. Cashfree transaction fees, paid third-party APIs and services, and future enhancements are excluded unless agreed in writing.</div>
  </div>
 </section>
 <section>
  <div class="container">
-  <div class="eyebrow animate">Commercials</div><h2 class="section-title animate delay-1">Defined investment. 12-week delivery.</h2><p class="section-desc animate delay-2">A fixed project cost for the scope defined in this proposal.</p>
+  <div class="eyebrow animate">Commercials</div><h2 class="section-title animate delay-1">Defined investment. 12-week delivery.</h2><p class="section-desc animate delay-2">A fixed project cost for the scope defined in this proposal, plus an annual maintenance plan once the platform is live.</p>
   <div class="totals-box animate delay-3">
+   <div class="total-row"><span class="total-label">Four exams: KCET, COMEDK, NEET UG & NEET PG</span><span class="total-val">Included</span></div>
    <div class="total-row"><span class="total-label">Product discovery, UX/UI & architecture</span><span class="total-val">Included</span></div>
-   <div class="total-row"><span class="total-label">Rank prediction & college/AIR data modules</span><span class="total-val">Included</span></div>
-   <div class="total-row"><span class="total-label">Uploads, multi-tenancy, dashboards & subscriptions</span><span class="total-val">Included</span></div>
+   <div class="total-row"><span class="total-label">College prediction, cut-off explorer & master data</span><span class="total-val">Included</span></div>
+   <div class="total-row"><span class="total-label">Crawler, uploads, multi-tenancy, dashboards & subscriptions</span><span class="total-val">Included</span></div>
    <div class="total-row"><span class="total-label">QA, deployment & handover</span><span class="total-val">Included</span></div>
-   <div class="total-row total-grand"><div><span class="total-label">Total Project Cost</span><span class="gst-note">Third-party and recurring infrastructure costs excluded</span></div><div style="text-align:right"><span class="total-val"><em>₹</em>3,00,000</span></div></div>
+   <div class="total-row total-grand"><div><span class="total-label">Total Project Cost</span><span class="gst-note">One-time cost for the scope above</span></div><div style="text-align:right"><span class="total-val"><em>₹</em>3,50,000</span></div></div>
   </div>
-  <div class="amc-note" style="margin-top:18px"><div class="amc-icon">◷</div><p><strong>Delivery timeline: 12 weeks</strong><br/>The timeline starts after kickoff, scope sign-off and receipt of required data/access. Delays in source data, approvals, or feedback may shift the launch date. Payment milestones and post-launch support terms can be confirmed in the final agreement.</p></div>
+
+  <h3 class="section-sub animate">Annual maintenance (AMC)</h3>
+  <div class="totals-box animate">
+   <ul class="amc-list">
+    <li><span class="amc-tick">✓</span><span><b>Server cost included.</b> Hosting for the platform is covered within the AMC.</span></li>
+    <li><span class="amc-tick">✓</span><span><b>Database handling & cleaning.</b> Ongoing care of the database, including cleaning and correcting records.</span></li>
+    <li><span class="amc-tick">✓</span><span><b>Regular support through the year.</b> Help with day-to-day issues and questions for the full AMC year.</span></li>
+   </ul>
+   <div class="total-row total-grand"><div><span class="total-label">AMC</span><span class="gst-note">₹10,000 per month, starting from go-live</span></div><div style="text-align:right;white-space:nowrap;margin-left:12px"><span class="total-val"><em>₹</em>1,20,000 <span style="font-size:13px;font-weight:500;color:var(--muted)">/ year</span></span></div></div>
+  </div>
+  <div class="amc-note" style="margin-top:18px"><div class="amc-icon">＋</div><p><strong>Additional work on a man-day basis</strong><br/>Anything outside the scope of this proposal, such as new exams, new features or changes to agreed modules, is charged on a man-day basis according to the effort involved. Each request is estimated and approved before work starts.</p></div>
+  <div class="amc-note" style="margin-top:18px"><div class="amc-icon">◷</div><p><strong>Delivery timeline: 12 weeks</strong><br/>The timeline starts after kickoff, scope sign-off and receipt of required data/access. Delays in source data, approvals, or feedback may shift the launch date. Payment milestones can be confirmed in the final agreement.</p></div>
  </div>
 </section>
 <section class="final-cta">
@@ -497,7 +515,7 @@ footer strong{color:var(--white-60);}
 </section>
 <footer>
  <div class="footer-logos"><img src="https://devphant.com/images/logo.png" alt="Devphant" onerror="this.style.display='none'"/><span class="footer-sep">×</span><span class="prime-brand" style="display:flex;align-items:center;gap:8px"><img src="https://www.primepariksha.com/favicon.ico" alt="Prime Pariksha logo" style="height:22px;width:22px;object-fit:contain;background:#fff;border-radius:4px;padding:2px"/><strong style="color:#fff;font-family:'Space Grotesk',sans-serif">Prime Pariksha</strong></span></div>
- <div class="footer-div"></div><p><strong>Prime Pariksha — Rank Prediction SaaS</strong><br/>Product scope & project proposal · Prepared by Devphant · October 2026</p><p>Confidential proposal. Final scope and commercial terms are subject to written approval.</p>
+ <div class="footer-div"></div><p><strong>Prime Pariksha — Rank Prediction SaaS</strong><br/>Product scope & project proposal · Prepared by Devphant · Revised November 2026</p><p>Confidential proposal. Final scope and commercial terms are subject to written approval.</p>
 </footer>
 <script>
 function switchTab(name,el){document.querySelectorAll('.db-tab').forEach(t=>t.classList.remove('active'));document.querySelectorAll('.db-panel').forEach(p=>p.classList.remove('active'));el.classList.add('active');const panel=document.getElementById('panel-'+name);if(panel)panel.classList.add('active');}
